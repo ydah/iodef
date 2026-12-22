@@ -1,12 +1,14 @@
-<h1 align="center">IODEF</h1>
+<h1 align="center">
+  <a href="https://ydah.github.io/iodef/"><img src="docs/favicon.svg" width="80" alt=""></a><br>
+  iodef
+</h1>
 
 <p align="center">Incident reports in JSON, CBOR, and XML.</p>
 
 <p align="center">
-  <a href="https://rubygems.org/gems/iodef"><img src="https://img.shields.io/gem/v/iodef" alt="Gem version"></a>
-  <a href="https://github.com/ydah/iodef/actions/workflows/main.yml"><img src="https://github.com/ydah/iodef/actions/workflows/main.yml/badge.svg?branch=main" alt="CI"></a>
-  <a href="https://www.ruby-lang.org/"><img src="https://img.shields.io/badge/Ruby-%3E%3D%203.3-CC342D?logo=ruby&amp;logoColor=white" alt="Ruby 3.3 or later"></a>
-  <a href="LICENSE.txt"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License"></a>
+  <a href="https://rubygems.org/gems/iodef"><img src="https://img.shields.io/gem/v/iodef?style=flat-square&amp;label=gem&amp;color=319e8c&amp;logo=rubygems&amp;logoColor=white" alt="RubyGems version"></a>
+  <a href="iodef.gemspec"><img src="https://img.shields.io/badge/Ruby-3.3%2B-cc342d?style=flat-square&amp;logo=ruby&amp;logoColor=white" alt="Ruby &gt;= 3.3.0"></a>
+  <a href="https://github.com/ydah/iodef/actions/workflows/main.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/iodef/main.yml?style=flat-square&amp;branch=main&amp;label=CI" alt="CI status"></a>
 </p>
 
 <p align="center">
